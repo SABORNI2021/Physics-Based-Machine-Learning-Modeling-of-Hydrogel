@@ -1,0 +1,10 @@
+{
+  "R2_mu_test": 0.999715415135516,
+  "mean_abs_rel_err_mu_test_%": 0.4621406603027854,
+  "physics_R2_stress_training_range": 0.9998935550937639,
+  "blackbox_R2_stress_training_range": 0.999904624633596,
+  "physics_R2_stress_extrapolation": 0.9999416849391844,
+  "blackbox_R2_stress_extrapolation": 0.7888700434420809,
+  "physics_stress_at_lambda1_kPa": 0.0,
+  "blackbox_stress_at_lambda1_kPa_mean_abs": 0.009346717713028753
+}
